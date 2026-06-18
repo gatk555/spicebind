@@ -79,6 +79,11 @@ cmake ..
 cmake --build .
 cmake --build . --target debug  # Optional: builds debug version
 ```
+By default, cmake will look for the ngspice library in /usr.
+If it installed elsewhere, the first cmake command should be:
+```bash
+cmake -DNGSPICE_ROOT=/path/to/ngspice ..
+```
 
 **Option 2: Python Integration**
 ```bash
